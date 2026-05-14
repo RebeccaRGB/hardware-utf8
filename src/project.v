@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2024 Rebecca G. Bettencourt
+ * Copyright (c) 2024-2026 Rebecca G. Bettencourt
  * SPDX-License-Identifier: Apache-2.0
  */
 
